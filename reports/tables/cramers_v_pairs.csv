@@ -1,0 +1,5 @@
+,cramers_v
+market_segment / distribution_channel,0.685
+agent / market_segment,0.659
+reserved_room_type / assigned_room_type,0.753
+market_segment / deposit_type,0.361

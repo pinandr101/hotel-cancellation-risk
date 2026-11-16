@@ -1,0 +1,14 @@
+seed: 42
+
+data:
+  raw: data/raw/hotel_bookings.csv
+  initial: data/initial/initial.csv
+  incoming_dir: data/incoming
+
+split:
+  initial_end: "2016-11-01"
+  batch_months: 2
+
+eda:
+  figures_dir: reports/figures
+  tables_dir: reports/tables

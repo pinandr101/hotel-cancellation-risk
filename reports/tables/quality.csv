@@ -1,0 +1,17 @@
+,count
+Записей,70389
+Полных дубликатов,21164
+Пропуски children,4
+Пропуски country,351
+Пропуски agent,9179
+Пропуски company,66465
+Нет ни одного гостя,79
+Нет взрослых при наличии детей,140
+Ноль ночей,481
+adr = 0,1323
+adr < 0,0
+adr > 1000,1
+children или babies >= 9,3
+meal = Undefined,605
+market_segment = Undefined,2
+distribution_channel = Undefined,5

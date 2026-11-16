@@ -1,0 +1,6 @@
+group,size,rate_true,rate_false
+reservation_status = Canceled/No-Show,25445,1.0,0.0
+assigned_room_type != reserved_room_type,10193,0.0439,0.4153
+booking_changes > 0,10346,0.1414,0.3994
+required_car_parking_spaces > 0,4676,0.0,0.3872
+country = PRT,32581,0.5658,0.1854

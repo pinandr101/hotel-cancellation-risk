@@ -1,0 +1,12 @@
+,cramers_v
+reservation_status,1.0
+deposit_type,0.52
+agent,0.421
+country,0.414
+market_segment,0.29
+assigned_room_type,0.248
+distribution_channel,0.171
+hotel,0.141
+customer_type,0.105
+reserved_room_type,0.097
+meal,0.056
