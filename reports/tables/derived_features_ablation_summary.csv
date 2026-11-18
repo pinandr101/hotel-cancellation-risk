@@ -1,0 +1,5 @@
+name,roc_auc_mean,roc_auc_std,pr_auc_mean
+Hist_Boost_derived,0.918516,0.050849,0.888851
+Hist_Boost_no_derived,0.918619,0.049351,0.887246
+LR_L2_C0.01_derived,0.910897,0.050540,0.874480
+LR_L2_C0.01_no_derived,0.897778,0.048043,0.851514

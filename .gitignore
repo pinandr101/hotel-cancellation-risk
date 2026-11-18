@@ -6,4 +6,4 @@ venv/
 .vscode/
 .ipynb_checkpoints/
 mlruns/
-models/
+/data/processed/
