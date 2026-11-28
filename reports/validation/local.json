@@ -1,0 +1,116 @@
+[
+  {
+    "kind": "TP",
+    "row": 7991,
+    "actual": 1,
+    "probability": 0.9908698170323552,
+    "effects": [
+      {
+        "feature": "deposit_type",
+        "value": "Non Refund",
+        "typical": "No Deposit",
+        "delta": 0.6828182354290759
+      },
+      {
+        "feature": "distribution_channel",
+        "value": "Corporate",
+        "typical": "TA/TO",
+        "delta": -0.002114959964466312
+      },
+      {
+        "feature": "lead_time",
+        "value": "5",
+        "typical": "56.0",
+        "delta": 0.0005946159795430228
+      },
+      {
+        "feature": "hotel",
+        "value": "City Hotel",
+        "typical": "City Hotel",
+        "delta": 0.0
+      },
+      {
+        "feature": "stays_in_weekend_nights",
+        "value": "1",
+        "typical": "1.0",
+        "delta": 0.0
+      }
+    ]
+  },
+  {
+    "kind": "FP",
+    "row": 13141,
+    "actual": 0,
+    "probability": 0.33939582878598107,
+    "effects": [
+      {
+        "feature": "lead_time",
+        "value": "11",
+        "typical": "56.0",
+        "delta": -0.14345005392051224
+      },
+      {
+        "feature": "total_of_special_requests",
+        "value": "2",
+        "typical": "0.0",
+        "delta": -0.06618718000617402
+      },
+      {
+        "feature": "babies",
+        "value": "2",
+        "typical": "0.0",
+        "delta": 0.03161800345029009
+      },
+      {
+        "feature": "stays_in_weekend_nights",
+        "value": "0",
+        "typical": "1.0",
+        "delta": -0.008718570154079175
+      },
+      {
+        "feature": "adr",
+        "value": "248.0",
+        "typical": "81.0",
+        "delta": -0.008382748313458588
+      }
+    ]
+  },
+  {
+    "kind": "FN",
+    "row": 6600,
+    "actual": 1,
+    "probability": 0.03863295324833818,
+    "effects": [
+      {
+        "feature": "country",
+        "value": "ISR",
+        "typical": "PRT",
+        "delta": -0.49824192903307196
+      },
+      {
+        "feature": "lead_time",
+        "value": "188",
+        "typical": "56.0",
+        "delta": -0.036689533202677524
+      },
+      {
+        "feature": "company",
+        "value": "nan",
+        "typical": "137.0",
+        "delta": -0.0016108030188099476
+      },
+      {
+        "feature": "adr",
+        "value": "105.3",
+        "typical": "81.0",
+        "delta": 0.0010220912898046622
+      },
+      {
+        "feature": "hotel",
+        "value": "City Hotel",
+        "typical": "City Hotel",
+        "delta": 0.0
+      }
+    ]
+  }
+]

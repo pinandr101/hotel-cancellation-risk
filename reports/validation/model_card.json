@@ -1,0 +1,176 @@
+{
+  "version": "v1",
+  "purpose": "Retrospective demonstration of hotel cancellation risk; not approved for operational decisions",
+  "training": {
+    "start": "2015-07-01",
+    "end": "2016-06-30",
+    "n": 49104,
+    "feature_count": 89,
+    "data_sha256": "e271a42b704dec2460c745a7d5530d22e1e39d003a5c8b818b4975a15d051123",
+    "parameters": {
+      "categorical_features": "from_dtype",
+      "class_weight": null,
+      "early_stopping": "auto",
+      "interaction_cst": null,
+      "l2_regularization": 0.0,
+      "learning_rate": 0.08,
+      "loss": "log_loss",
+      "max_bins": 255,
+      "max_depth": null,
+      "max_features": 1.0,
+      "max_iter": 80,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 45,
+      "monotonic_cst": null,
+      "n_iter_no_change": 10,
+      "random_state": 42,
+      "scoring": "loss",
+      "tol": 1e-07,
+      "validation_fraction": 0.1,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "test_period": "2016-07-01..2016-10-31",
+  "limitations": [
+    "No historical snapshots of booking fields",
+    "Probability underestimation",
+    "Temporal drift",
+    "Low test recall"
+  ],
+  "model_sha256": "99df90ef1e37cb577d81153936b8f71f5dba702a5247c036201b6558dc462edc",
+  "environment": {
+    "python": "3.14.3",
+    "pandas": "3.0.5",
+    "sklearn": "1.8.0",
+    "numpy": "2.5.3"
+  },
+  "thresholds": {
+    "tau1": 0.03,
+    "tau2": 0.16,
+    "oof": {
+      "roc_auc": 0.9225148852260754,
+      "pr_auc": 0.8965245712976672,
+      "brier": 0.09837843737062703,
+      "precision": 0.648730174175343,
+      "recall": 0.9034487431397791,
+      "f1": 0.7551893070540594,
+      "accuracy": 0.7968893170124286,
+      "tn": 20584,
+      "fp": 7220,
+      "fn": 1425,
+      "tp": 13334,
+      "cost": 14345,
+      "n": 42563,
+      "actual": 0.3467565726100134,
+      "predicted": 0.3246739697293879
+    },
+    "oof_standard": {
+      "roc_auc": 0.9225148852260754,
+      "pr_auc": 0.8965245712976672,
+      "brier": 0.09837843737062703,
+      "precision": 0.8724763608484539,
+      "recall": 0.6939494545700928,
+      "f1": 0.7730394746773341,
+      "accuracy": 0.8587035688273853,
+      "tn": 26307,
+      "fp": 1497,
+      "fn": 4517,
+      "tp": 10242,
+      "cost": 24082,
+      "n": 42563,
+      "actual": 0.3467565726100134,
+      "predicted": 0.3246739697293879
+    },
+    "attention_share": 0.6826821417663229
+  },
+  "acceptance": {
+    "auc": false,
+    "gain": true,
+    "precision": true,
+    "recall": false,
+    "brier": true
+  },
+  "test": {
+    "model": "Hist_Boost",
+    "threshold": 0.16,
+    "roc_auc": 0.8211188708727981,
+    "pr_auc": 0.7658806050199644,
+    "brier": 0.20672767945654535,
+    "precision": 0.725231646471846,
+    "recall": 0.5181413112667091,
+    "f1": 0.604440484146432,
+    "accuracy": 0.7487382670628744,
+    "tn": 11804,
+    "fp": 1542,
+    "fn": 3785,
+    "tp": 4070,
+    "cost": 20467,
+    "n": 21201,
+    "actual": 0.37050139144379984,
+    "predicted": 0.18986088716713773
+  },
+  "confidence_intervals": {
+    "roc_auc": {
+      "lower": 0.8021949362493815,
+      "upper": 0.838403867278979
+    },
+    "pr_auc": {
+      "lower": 0.730321195877852,
+      "upper": 0.7956172991784719
+    },
+    "brier": {
+      "lower": 0.1952564617096307,
+      "upper": 0.21862523211552015
+    },
+    "precision": {
+      "lower": 0.6849212789049534,
+      "upper": 0.7624643630418881
+    },
+    "recall": {
+      "lower": 0.4759995423375436,
+      "upper": 0.556599094493939
+    },
+    "gain_baseline": {
+      "lower": 0.30219493624938154,
+      "upper": 0.338403867278979
+    },
+    "diff_tuned": {
+      "lower": -0.007502213472795438,
+      "upper": -0.0032733970809793846
+    },
+    "diff_rf": {
+      "lower": -0.06488944750528824,
+      "upper": -0.0470714325428598
+    }
+  },
+  "importance": [
+    "country",
+    "deposit_type",
+    "required_car_parking_spaces",
+    "market_segment",
+    "lead_time"
+  ],
+  "monitoring": {
+    "seed": 42,
+    "bootstrap_repeats": 1000,
+    "min_roc_auc": 0.85,
+    "min_auc_gain": 0.1,
+    "min_precision": 0.5,
+    "min_recall": 0.7,
+    "cost_fn": 5,
+    "cost_fp": 1,
+    "max_attention_share": 0.7,
+    "max_auc_drop": 0.03,
+    "max_probability_gap": 0.05,
+    "max_psi": 0.2,
+    "max_robustness_auc_drop": 0.03,
+    "threshold_grid_step": 0.01,
+    "baseline": "Dummy_prior, trained on training period",
+    "brier_rule": "Brier must be lower than baseline",
+    "threshold_rule": "minimize 5*FN+FP on pooled out-of-fold predictions subject to precision >=0.50; lower threshold strictly below upper, maximum coverage <=70%",
+    "comparison": "selected Hist_Boost vs top CV configuration Hist_Boost_tuned_0.08_120; additionally Random_Forest as best other family",
+    "interpretation": "raw feature permutation, partial dependence, local replacement by training typical values; investigate dominant or unavailable features"
+  },
+  "decision": "revision_required"
+}

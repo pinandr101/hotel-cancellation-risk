@@ -1,0 +1,12 @@
+feature,value,probability
+country,PRT,0.4234970136127198
+country,GBR,0.11787470695017525
+country,ESP,0.12298064134026204
+country,FRA,0.11559425298640016
+country,DEU,0.11072828355780873
+country,ITA,0.1336509351504522
+deposit_type,No Deposit,0.12492253317504487
+deposit_type,Non Refund,0.9105899388688781
+deposit_type,Refundable,0.12492253317504487
+required_car_parking_spaces,0,0.19265765071044685
+required_car_parking_spaces,1,0.0930620462305734

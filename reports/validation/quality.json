@@ -1,0 +1,413 @@
+{
+  "batch_01": {
+    "ok": true,
+    "checks": {
+      "DQ-01": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-02": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-03": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-04": {
+        "violations": 34,
+        "severity": "exclude"
+      },
+      "DQ-05": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-06": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-07": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-08": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-09": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-10": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-11": {
+        "violations": 1,
+        "severity": "warn"
+      }
+    },
+    "rows": 8314,
+    "excluded": 34,
+    "missing": {
+      "children": 0.0,
+      "country": 0.006495068559057012
+    },
+    "duplicate_share": 0.22071205196054847,
+    "psi": {
+      "lead_time": 0.06531431529041166,
+      "adr": 0.08672431673111124,
+      "deposit_type": 0.02169480749002366,
+      "market_segment": 0.16945892836082493,
+      "country": 0.21391217746321123
+    },
+    "invalid_labels": 0
+  },
+  "batch_02": {
+    "ok": true,
+    "checks": {
+      "DQ-01": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-02": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-03": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-04": {
+        "violations": 17,
+        "severity": "exclude"
+      },
+      "DQ-05": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-06": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-07": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-08": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-09": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-10": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-11": {
+        "violations": 3,
+        "severity": "warn"
+      }
+    },
+    "rows": 7858,
+    "excluded": 17,
+    "missing": {
+      "children": 0.0,
+      "country": 0.00559938915754645
+    },
+    "duplicate_share": 0.2191397302112497,
+    "psi": {
+      "lead_time": 0.29022312258902594,
+      "adr": 0.2501491761129531,
+      "deposit_type": 0.04893243353731811,
+      "market_segment": 0.27756877779688527,
+      "country": 0.1947653771375475
+    },
+    "invalid_labels": 0
+  },
+  "batch_03": {
+    "ok": true,
+    "checks": {
+      "DQ-01": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-02": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-03": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-04": {
+        "violations": 29,
+        "severity": "exclude"
+      },
+      "DQ-05": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-06": {
+        "violations": 1,
+        "severity": "exclude"
+      },
+      "DQ-07": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-08": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-09": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-10": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-11": {
+        "violations": 1,
+        "severity": "warn"
+      }
+    },
+    "rows": 10631,
+    "excluded": 30,
+    "missing": {
+      "children": 0.0,
+      "country": 0.003668516602389239
+    },
+    "duplicate_share": 0.26441538895682437,
+    "psi": {
+      "lead_time": 0.11395607666646575,
+      "adr": 0.17872870839912575,
+      "deposit_type": 0.00793955045746792,
+      "market_segment": 0.13707140582234836,
+      "country": 0.2738426376330166
+    },
+    "invalid_labels": 0
+  },
+  "batch_04": {
+    "ok": true,
+    "checks": {
+      "DQ-01": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-02": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-03": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-04": {
+        "violations": 16,
+        "severity": "exclude"
+      },
+      "DQ-05": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-06": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-07": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-08": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-09": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-10": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-11": {
+        "violations": 3,
+        "severity": "warn"
+      }
+    },
+    "rows": 11960,
+    "excluded": 16,
+    "missing": {
+      "children": 0.0,
+      "country": 0.0
+    },
+    "duplicate_share": 0.26229096989966555,
+    "psi": {
+      "lead_time": 0.2652158742622605,
+      "adr": 0.9028667367737461,
+      "deposit_type": 0.0018578597092744772,
+      "market_segment": 0.1313925152616377,
+      "country": 0.37002748594979507
+    },
+    "invalid_labels": 0
+  },
+  "batch_05": {
+    "ok": true,
+    "checks": {
+      "DQ-01": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-02": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-03": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-04": {
+        "violations": 5,
+        "severity": "exclude"
+      },
+      "DQ-05": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-06": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-07": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-08": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-09": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-10": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-11": {
+        "violations": 5,
+        "severity": "warn"
+      }
+    },
+    "rows": 10238,
+    "excluded": 5,
+    "missing": {
+      "children": 0.0,
+      "country": 0.0
+    },
+    "duplicate_share": 0.12941980855635865,
+    "psi": {
+      "lead_time": 0.3919564738986746,
+      "adr": 2.2826328229660224,
+      "deposit_type": 0.26666076452435994,
+      "market_segment": 0.5752077863093498,
+      "country": 0.5082151936896874
+    },
+    "invalid_labels": 0
+  },
+  "corrupted": {
+    "ok": true,
+    "checks": {
+      "DQ-01": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-02": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-03": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-04": {
+        "violations": 4,
+        "severity": "exclude"
+      },
+      "DQ-05": {
+        "violations": 3,
+        "severity": "exclude"
+      },
+      "DQ-06": {
+        "violations": 3,
+        "severity": "exclude"
+      },
+      "DQ-07": {
+        "violations": 0,
+        "severity": "exclude"
+      },
+      "DQ-08": {
+        "violations": 3,
+        "severity": "warn"
+      },
+      "DQ-09": {
+        "violations": 1,
+        "severity": "warn"
+      },
+      "DQ-10": {
+        "violations": 0,
+        "severity": "warn"
+      },
+      "DQ-11": {
+        "violations": 5,
+        "severity": "warn"
+      }
+    },
+    "rows": 300,
+    "excluded": 10,
+    "missing": {
+      "children": 0.0,
+      "country": 0.06
+    },
+    "duplicate_share": 0.3566666666666667,
+    "psi": {
+      "lead_time": 0.6696878574741676,
+      "adr": 0.5959795305498591,
+      "deposit_type": 0.29844782203184067,
+      "market_segment": 0.44603457766980764,
+      "country": 0.5540825407443701
+    },
+    "invalid_labels": 3,
+    "predictions_saved": 290
+  },
+  "missing_column": {
+    "ok": false,
+    "checks": {
+      "DQ-01": {
+        "violations": 1,
+        "severity": "block"
+      }
+    },
+    "rows": 300,
+    "excluded": 300
+  },
+  "invalid_date": {
+    "ok": false,
+    "checks": {
+      "DQ-01": {
+        "violations": 0,
+        "severity": "block"
+      },
+      "DQ-02": {
+        "violations": 1,
+        "severity": "block"
+      }
+    },
+    "rows": 300,
+    "excluded": 300
+  }
+}

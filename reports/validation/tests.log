@@ -1,0 +1,16 @@
+test_cleaning_repeatable (test_features.FeatureTest.test_cleaning_repeatable) ... ok
+test_cv_does_not_split_same_date (test_features.FeatureTest.test_cv_does_not_split_same_date) ... ok
+test_determinism (test_features.FeatureTest.test_determinism) ... ok
+test_no_leakage_columns (test_features.FeatureTest.test_no_leakage_columns) ... ok
+test_delayed_labels (test_validation.ValidationTests.test_delayed_labels) ... ok
+test_duplicates_warning_not_removal (test_validation.ValidationTests.test_duplicates_warning_not_removal) ... ok
+test_integer_guests_nights_and_missing (test_validation.ValidationTests.test_integer_guests_nights_and_missing) ... ok
+test_psi (test_validation.ValidationTests.test_psi) ... ok
+test_row_errors_and_unknown (test_validation.ValidationTests.test_row_errors_and_unknown) ... ok
+test_structure_and_dates (test_validation.ValidationTests.test_structure_and_dates) ... ok
+test_thresholds (test_validation.ValidationTests.test_thresholds) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.105s
+
+OK

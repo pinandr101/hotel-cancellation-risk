@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "bootstrap_repeats": 1000,
+  "min_roc_auc": 0.85,
+  "min_auc_gain": 0.10,
+  "min_precision": 0.50,
+  "min_recall": 0.70,
+  "cost_fn": 5,
+  "cost_fp": 1,
+  "max_attention_share": 0.70,
+  "max_auc_drop": 0.03,
+  "max_probability_gap": 0.05,
+  "max_psi": 0.20,
+  "max_robustness_auc_drop": 0.03,
+  "threshold_grid_step": 0.01,
+  "baseline": "Dummy_prior, trained on training period",
+  "brier_rule": "Brier must be lower than baseline",
+  "threshold_rule": "minimize 5*FN+FP on pooled out-of-fold predictions subject to precision >=0.50; lower threshold strictly below upper, maximum coverage <=70%",
+  "comparison": "selected Hist_Boost vs top CV configuration Hist_Boost_tuned_0.08_120; additionally Random_Forest as best other family",
+  "interpretation": "raw feature permutation, partial dependence, local replacement by training typical values; investigate dominant or unavailable features"
+}
