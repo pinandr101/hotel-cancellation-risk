@@ -1,0 +1,3 @@
+-r requirements.txt
+streamlit>=1.45,<2
+mlflow>=3,<4

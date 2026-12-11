@@ -1,0 +1,23 @@
+services:
+  api:
+    build: .
+    command: python -m uvicorn src.service.api:app --host 0.0.0.0 --port 8000
+    ports: ["8000:8000"]
+    environment:
+      HOTEL_STATE: /app/data/processed/system
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "2"
+    volumes:
+      - system:/app/data/processed/system
+  dashboard:
+    build: .
+    command: python -m streamlit run src/service/dashboard.py --server.address=0.0.0.0 --server.port=8501
+    ports: ["8501:8501"]
+    environment:
+      HOTEL_STATE: /app/data/processed/system
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "2"
+    volumes:
+      - system:/app/data/processed/system
+volumes:
+  system:

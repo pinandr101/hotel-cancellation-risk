@@ -100,3 +100,75 @@ python -m unittest discover -s tests -v
 По результатам валидации модель направлена на доработку. В демонстрационном режиме допускается
 использование прогнозов версии v1 с предупреждением о выявленных ограничениях. Результаты оценки
 служат основанием для дальнейшего переобучения модели.
+## Интеграция
+
+Из корня репозитория (Python 3.14.3 — целевое окружение; в приложенных
+результатах проверено Python 3.13.5, pandas 2.2.3, sklearn 1.8.0):
+
+```bash
+pip install -r requirements.txt
+python -m src.service.system process data/incoming/batch_01.csv
+python -m src.service.system process data/incoming/batch_02.csv
+python -m src.service.system process data/incoming/batch_03.csv
+python -m src.service.system process data/incoming/batch_04.csv
+python -m src.service.system process data/incoming/batch_05.csv
+python -m src.service.system status
+python -m uvicorn src.service.api:app --host 127.0.0.1 --port 8000
+```
+
+Панель FastAPI: http://127.0.0.1:8000/; Swagger UI: http://127.0.0.1:8000/docs.
+`POST /predict`, `GET /kpi?hotel=City%20Hotel`, `GET /health`, `GET /high-risk.csv`.
+Пример JSON и фактический ответ приведены в `reports/integration/demo.json`.
+
+Для Streamlit и MLflow (дополнительные зависимости, запуск не проверялся в
+изолированной среде):
+
+```bash
+pip install -r requirements-integration.txt
+python -m streamlit run src/service/dashboard.py
+python -m src.service.registry_mlflow
+```
+
+Последняя команда синхронизирует версии, параметры, метрики, происхождение и
+алиас `champion` в MLflow; повторяется после обработки или отката. Рабочая
+версия обслуживания определяется атомарным указателем в SQLite. При отсутствии
+MLflow локальная система продолжает работать. Для отката:
+
+```bash
+python -m src.service.system rollback v1
+python -m src.service.system rollback candidate_batch_04_ad043c01
+```
+
+Откат возможен только к зарегистрированной версии. Результаты ранее обработанных
+порций остаются неизменными. ВНИМАНИЕ: ни одна версия не сертифицирована для
+оперативных решений; идентификатор строки — технический, не идентификатор брони.
+
+`HOTEL_STATE` задаёт отдельный каталог для экспериментов; по умолчанию
+`data/processed/system`. Не удаляйте рабочий каталог для повторного запуска;
+для чистого эксперимента укажите новый каталог. Новые имена CSV требуют
+`--start YYYY-MM-DD --end YYYY-MM-DD` (конец исключается). Для пяти исходных
+порций период задан заранее. Повторный SHA-256 не меняет прогнозы, только журнал.
+Порция без меток прогнозируется, но не участвует в обучении и оценке; отдельный
+импорт поздних меток в учебном сценарии не реализован. Метрики и PSI относятся
+ко всей порции, фильтр отеля действует на KPI и списки. При первой размеченной
+порции независимого контроля нет; затем кандидат обучается на начальном train и
+строго более ранних порциях, сравнивается на текущей, замена действует со следующей.
+Порог риска фиксирован по главе 4. PSI сравнивается с обучением активной версии.
+
+Docker:
+
+```bash
+docker compose up --build -d
+docker compose run --rm api python -m src.service.system process data/incoming/batch_01.csv
+docker compose run --rm api python -m src.service.registry_mlflow
+```
+
+Повторите команду для остальных порций. API: порт 8000; Streamlit: 8501.
+Автотесты: `python -m unittest discover -s tests -v`. Отчёт демонстрации:
+`reports/integration/demo.json`, `batch_01.png` … `batch_05.png`, `tests.log`.
+
+Проверка воспроизводимости после обработки всех пяти порций:
+`python -m src.service.reproduce`. Скрипт повторяет полный сценарий в отдельном
+временном каталоге, сравнивает упорядоченные прогнозы, число строк, версии и
+активную модель с текущей витриной. Фактически полученный результат —
+`reports/integration/reproducibility.json`.
